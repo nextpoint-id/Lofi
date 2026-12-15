@@ -4,6 +4,11 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
+## [1.0.1] — Build 14037 (2026-12-15)
+
+- **Window Reopen After Close (`×`) Fix:** Fixed an issue reported on Beta (`#2`) where closing the main window with the red Close button (without quitting via `⌘Q`) prevented the window from reopening when clicking the Dock icon, switching via `⌘Tab`, launching from Spotlight/Applications, or pressing `⌘N`. Added an explicit `WindowGroup(id: "main")` reopen handler and ignored closed/dead `NSWindow` instances during restore.
+- **Unified Support Contact:** Standardized in-app About window and documentation contact links to `lofi@nextpoint.id`.
+
 ## [1.0.1] — Build 14036 (2026-12-14)
 
 - **Dual-Pane Folder Tree Proportions:** Adjusted default (`190 pt`) and minimum (`172 pt`) folder tree widths in `2 Pane • 2 Tree` and single-sidebar layouts across Finder, Win Classic, and Win 11 skins so folder labels, cloud drives, and server names remain cleanly readable.

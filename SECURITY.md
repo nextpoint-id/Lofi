@@ -10,12 +10,12 @@ Before running any downloaded `.pkg`, you can verify its cryptographic integrity
 
 ```bash
 # 1. Verify SHA-256 checksum
-shasum -a 256 ~/Downloads/Lofi-1.0.1-b14036.pkg
-# Expected (v1.0.1 build 14036):
-# a6b121b43baf916895ec00b30ccddc18fab37b0154b8978a8a3c11b2eaed2d0c
+shasum -a 256 ~/Downloads/Lofi-1.0.1-b14037.pkg
+# Expected (v1.0.1 build 14037):
+# 6c857e879682fe32ac0719c844795caf8db2ef3da36bcd9bd48a0731f6c1b770
 
 # 2. Inspect installer payload (installs Lofi.app into /Applications)
-pkgutil --payload-files ~/Downloads/Lofi-1.0.1-b14036.pkg
+pkgutil --payload-files ~/Downloads/Lofi-1.0.1-b14037.pkg
 ```
 
 ## Pre-App Store Code Signing Status
