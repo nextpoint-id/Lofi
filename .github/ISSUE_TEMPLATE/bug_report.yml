@@ -1,0 +1,51 @@
+name: Bug Report
+description: Report a crash, layout issue, or unexpected behavior in Lofi for macOS
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Lofi**! For faster diagnostics, you can also send reports straight from **Help → Report a Bug / Error...** inside the app.
+  - type: input
+    id: lofi_version
+    attributes:
+      label: Lofi Version & Build
+      description: Found in Lofi → About Lofi (e.g. 1.0.1 build 14036)
+      placeholder: "1.0.1 (14036)"
+    validations:
+      required: true
+  - type: dropdown
+    id: macos_chip
+    attributes:
+      label: Mac Architecture & macOS Version
+      options:
+        - "Apple Silicon (M1/M2/M3/M4+) — macOS 15 Sequoia"
+        - "Apple Silicon (M1/M2/M3/M4+) — macOS 14 Sonoma"
+        - "Apple Silicon — macOS 26+"
+        - "Intel Mac — macOS 14/15+"
+    validations:
+      required: true
+  - type: dropdown
+    id: skin
+    attributes:
+      label: Active Skin
+      options:
+        - Finder
+        - Win Classic (Explorer)
+        - Win 11
+        - All Skins
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Crash Details (Optional)
+      description: Drag & drop screenshots or paste relevant details here.

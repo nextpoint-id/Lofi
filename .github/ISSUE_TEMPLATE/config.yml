@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website & Public Beta Download
+    url: https://lofi.nextpoint.id/
+    about: Download the latest .pkg installer and verify SHA-256 checksums.
+  - name: Security Vulnerability & Private Beta Support
+    url: mailto:lofi@nextpoint.id
+    about: Email Nextpoint Media directly for security issues or Pro license help.

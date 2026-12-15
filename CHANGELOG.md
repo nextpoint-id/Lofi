@@ -1,0 +1,30 @@
+# Changelog — Lofi: Dual Pane Cloud & Files
+
+All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are documented here.
+
+---
+
+## [1.0.1] — Build 14036 (2026-12-14)
+
+- **Dual-Pane Folder Tree Proportions:** Adjusted default (`190 pt`) and minimum (`172 pt`) folder tree widths in `2 Pane • 2 Tree` and single-sidebar layouts across Finder, Win Classic, and Win 11 skins so folder labels, cloud drives, and server names remain cleanly readable.
+- **Navigation & Ribbon Polish:** Added an **Up (`↑`)** enclosing-folder button to the **Finder** skin header bar next to Back/Forward, and streamlined the Win Classic top ribbon to keep `Home` and `View` crisp and uncluttered.
+- **Gallery Inline Rename:** Moved Gallery-mode renaming directly onto the item's filename label in the thumbnail filmstrip (matching Finder muscle memory), alongside full right-click context menu actions.
+- **External Drive Eject Notification:** Added a lightweight floating confirmation pill when an external drive or USB/SSD volume is safely ejected.
+
+## [1.0.1] — Builds 14032–14035 (2026-12-14)
+
+- **New Tab Opens `Home` Everywhere:** Creating a new tab (`+`, `⌘T`, Command Palette) now consistently opens `Home` across Finder, Win Classic, and Win 11 skins.
+- **Drive & Folder Management:** Added folder/drive renaming directly from the folder tree and a dedicated **Format Drive** workflow (supporting `ExFAT`, `MS-DOS FAT32`, `APFS`, `JHFS+` for mounted non-system external drives with strict system-volume protection).
+- **Startup Stability Fix:** Fixed an `NSSplitView` initialization crash (`setHoldingPriority`) introduced in build `14032`.
+- **Win Classic `2 Pane • 2 Tree` & `This Mac` Layout:** Fixed ribbon button clipping and responsive `This Mac` drive cards in narrow dual panes.
+
+## [1.0.1] — Build 14031 (2026-12-14)
+
+- **External Volume Detection:** Improved external SSD/USB volume visibility and capacity reporting inside `This Mac` / `This PC` and across Finder & Win Classic sidebars.
+- **Gallery Keyboard Navigation:** Auto-centered the bottom filmstrip selection when navigating left/right with arrow keys.
+- **Win 11 Tab Contrast & Finder Active Tab Polish:** Refined active-tab visibility across all three skins.
+
+## [1.0.1] — Build 14018 (2026-12-12)
+
+- Initial public **Lofi** brand release (**Lofi: Dual Pane Cloud & Files** — *Fast Local & Remote Explorer*), replacing the earlier **DualDeck** working name while keeping macOS bundle compatibility (`com.dualfinder.app`), entitlements, and Keychain credentials intact.
+- Added Win 11 skin (`Command Bar`, `Home`, `Disk Scanner`, `Git`, `AI Skills`), multi-tab support for Finder & Win Classic, and native cloud provider context menus for Google Drive & OneDrive.
