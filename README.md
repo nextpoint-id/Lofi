@@ -21,7 +21,88 @@
 
 Instead of switching between multiple tools, Lofi brings local files, Cloud Drives, external volumes, and remote servers together in one lightweight window.
 
-![Lofi Dual-Pane Explorer & Finder Skins](https://lofi.nextpoint.id/images/1.webp)
+![Lofi Finder Skin — Multi-Tab, Cloud Drive & Active FTP Server](https://lofi.nextpoint.id/images/1.webp)
+
+### 3 Instant Skins — One App
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <img src="https://lofi.nextpoint.id/images/8-1.webp" alt="Finder Skin" /><br />
+      <sub><strong>Native Finder Skin</strong></sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://lofi.nextpoint.id/images/8-2.webp" alt="Win Classic Skin" /><br />
+      <sub><strong>Win Classic Ribbon Skin</strong></sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="https://lofi.nextpoint.id/images/8-3.webp" alt="Win 11 Skin" /><br />
+      <sub><strong>Win 11 Tabs Skin</strong></sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>📸 Expand Full Screenshot Gallery &amp; Live Demos (10 More Views · Interactive Carousel on lofi.nextpoint.id)</strong></summary>
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/4.webp" alt="View Ribbon + Dual-Pane 2 Tree" /><br />
+      <sub><strong>1. View Ribbon &amp; Dual-Pane (2 Panes · 2 Trees)</strong><br />Two independent folder trees with Zoom, Extensions &amp; Compare toggles.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/2.webp" alt="Win Classic Ribbon + Live Preview &amp; Tags" /><br />
+      <sub><strong>2. Win Classic Ribbon + Live Preview &amp; Tags</strong><br />Right-side Preview Pane with metadata and native macOS color Tags.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/3.webp" alt="Win 11 Skin + Photo Gallery View" /><br />
+      <sub><strong>3. Win 11 Skin + Photo Gallery View</strong><br />Full-resolution preview above a smooth horizontal filmstrip with inline rename.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/5.webp" alt="Home Dashboard: Quick Access &amp; Drives" /><br />
+      <sub><strong>4. Home Dashboard: Quick Access &amp; Drives</strong><br />Category shortcuts, Macintosh HD capacity, and mounted external volumes.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/7.webp" alt="Expandable Folder Tree (Win 11 Skin)" /><br />
+      <sub><strong>5. Expandable Folder Tree</strong><br />Navigate nested local folders, Cloud Drives, and mounted drives from the sidebar.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/moving_files.webp" alt="Live Demo: Cross-Pane Drag &amp; Drop" /><br />
+      <sub><strong>6. Live Demo: Cross-Pane Drag &amp; Drop</strong><br />Move or copy items directly between split panels.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/disk-scan.webp" alt="Live Demo: Multi-Core Disk Scanner" /><br />
+      <sub><strong>7. Live Demo: Multi-Core Disk Scanner</strong><br />Fast animated storage scan with live file-type &amp; folder charts.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/6.webp" alt="Disk Usage Breakdown &amp; Duplicate Finder" /><br />
+      <sub><strong>8. Disk Breakdown &amp; SHA-256 Duplicate Finder</strong><br />Interactive donut chart, largest folders list, and duplicate file scanner.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/remote_server.webp" alt="Add Remote Server (SFTP) + Keychain" /><br />
+      <sub><strong>9. Add Remote Server (SFTP / FTPS / FTP)</strong><br />Configure remote hosts with passwords encrypted in local macOS Keychain.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://lofi.nextpoint.id/images/transfer-ftp.webp" alt="Live Upload to FTP Server public_html" /><br />
+      <sub><strong>10. Live Server Transfer Queue</strong><br />Upload or download remote files with real-time progress and Pause/Resume.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  Want an interactive slide-by-slide carousel? View it on <a href="https://lofi.nextpoint.id/#gallery"><strong>lofi.nextpoint.id/#gallery</strong></a>.
+</p>
+</details>
 
 ---
 
@@ -33,11 +114,6 @@ Instead of switching between multiple tools, Lofi brings local files, Cloud Driv
 - **Cloud Drive Integration:** Direct sidebar & folder-tree support for **iCloud Drive**, **Google Drive**, **OneDrive**, and **Dropbox**, including provider-specific right-click actions.
 - **Built-In SFTP / FTPS / FTP Client:** Connect to remote servers side-by-side with local folders using macOS Keychain-encrypted credentials and a Pause/Resume transfer queue.
 - **Power Utilities & Safe Drive Controls:** Multi-core **Disk Scanner**, **SHA-256 Duplicate Finder**, **Git** & **AI Skills** panels, plus safe **Rename / Format (non-system) / Eject** for USB flash drives and external SSDs.
-
-<p align="center">
-  <img src="https://lofi.nextpoint.id/images/4.webp" width="48%" alt="Lofi Dual-Pane View" />
-  <img src="https://lofi.nextpoint.id/images/3.webp" width="48%" alt="Lofi Win 11 Skin & Gallery" />
-</p>
 
 ---
 
