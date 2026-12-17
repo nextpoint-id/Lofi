@@ -4,6 +4,15 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
+## [1.0.2] — Build 14002 (2026-12-17)
+
+- **Instant File & Folder Selection:** Eliminated double-click gesture wait delays on single clicks across list and grid views so item selection highlights immediately.
+- **Lag-Free Scrolling, Hover & Tooltips:** Eliminated cross-pane hover glitches, optimized folder tree scrolling (`LazyVStack`), and replaced sluggish native tooltips with a fast, non-overflowing tooltip system across all skins.
+- **Titlebar Double-Click Fullscreen:** Restored standard macOS window behavior so double-clicking the top toolbar/titlebar toggles fullscreen smoothly.
+- **Win 11 Remote Server Management:** Added right-click server actions (`Connect`, `Disconnect`, `Edit Server...`, `Remove Server`) and quick `+` add-server controls in the Win 11 skin to match Finder & Win Classic.
+- **Clear Server Error Diagnostics & Online LED:** Added actionable error dialogs and inline login error feedback when SFTP/FTPS/FTP credentials, ports, or host connections fail, plus restored online status indicators in the sidebar.
+- **Synced Finder Tag Renames:** Renaming a Finder tag in the sidebar now immediately reflects across all right-click `Tags` menus on files and folders.
+
 ## [1.0.1] — Build 14037 (2026-12-15)
 
 - **Window Reopen After Close (`×`) Fix:** Fixed an issue reported on Beta (`#2`) where closing the main window with the red Close button (without quitting via `⌘Q`) prevented the window from reopening when clicking the Dock icon, switching via `⌘Tab`, launching from Spotlight/Applications, or pressing `⌘N`. Added an explicit `WindowGroup(id: "main")` reopen handler and ignored closed/dead `NSWindow` instances during restore.
