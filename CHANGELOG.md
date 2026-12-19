@@ -4,14 +4,14 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
-## [1.0.3] — Build 14010 (2026-12-19)
+## [1.0.3] — Build 14022 (2026-12-19)
 
-- **Disk Scanner & Duplicate Finder Upgrades:** Fixed doughnut chart spacing/spinner overlap while scanning, added clickable/hoverable category slices that filter results live, preserved Disk scan results when navigating into subfolders and pressing **Back**, and upgraded **Find Duplicates** with a configurable minimum size filter (`≥ 10 KB`–`≥ 10 MB`), fast pre-hash fingerprinting, live progress counts, and clear error reporting.
-- **Instant Selection & Smarter Double-Click:** Removed single-click selection lag in both file panes and folder trees across all skins, and cancelled pending slow-click rename timers on double-click so opening files/folders never triggers Rename by accident.
-- **Local Network & AirDrop Across All Skins:** Added **Network** discovery (Bonjour / SMB / AFP / SFTP / ARP + `smbutil` status diagnostics with live status feedback) and placed **AirDrop** cleanly inside the **Network** group in **Win 10** and **Win 11** skins (matching Finder parity).
-- **Dynamic Cloud Drive Detection & Folder Trees:** Automatically hides Cloud Drive entries that are not installed or enabled on your Mac, adds expandable subfolder trees for **iCloud Drive** and Cloud Drives in **Win 10** / **Win 11** (grouped cleanly in their own **Cloud Drive** section), and aligns cloud icon sizes.
-- **Favorites & Sidebar Parity:** Added user-pinned **Favorites** (`Add to / Remove from Favorites` right-click menu) across all skins—including a dedicated collapsible **Favorites** section in **Win 11**—plus full **Tags** right-click context menus (`Remove from Sidebar`, `Delete`, `Rename`, colors), **Tools** (`Disk`, `Skills`, `Git`), and unified `13pt` sidebar/pane typography.
-- **Finder Tabs & Agent Skills Viewer Polish:** Upgraded **Finder** skin tabs to attached tab styling matching Windows skins, and redesigned the **Agent Skills** detail sheet with a YAML frontmatter card, formatted Markdown preview, `Preview | Raw` toggle, and one-click `Copy`.
+- **FTP Upload & Remote Folder Creation Fix:** Removed the unsupported `--ftp-pasv` flag from remote `curl` calls so FTP uploads, downloads, new folder creation, rename, and delete work cleanly again.
+- **Silent In-App Auto-Update:** Updates now swap the app bundle silently in the background via a SHA-256 verified `.zip` package and relaunch automatically (**Update & Restart App**), with `.pkg` fallback only when needed.
+- **Default Win 10 Skin & 30-Day Pro Trial:** New installs start on the Win 10 Classic Ribbon skin with a 30-day Pro Trial (falling back cleanly to native Finder after expiry), plus an interactive 6-step **Feature Tour** (`Help → Feature Tour`).
+- **Favorites, Tree & Cloud Navigation Fixes:** Added Favorites support across skins, moved AirDrop under Network, clamped `Up` navigation at Cloud Drive roots, and aligned preview pane borders and soft tab styles across Finder and Win 10.
+- **Finder-Parity Delete & Replace Fixes:** Local deletions move to Trash immediately with `⌘Z` Undo (while remote and Trash deletions ask confirmation), and choosing **Replace** on a file conflict now overwrites cleanly without adding a `" copy"` suffix.
+- **Stability & Security Audit:** Fixed dual-pane `Undo`/`Redo` serialization, folder tree deletion safeguards, multi-select Batch Rename in Win 11, and Trash permission reload after app reactivation.
 
 ## [1.0.2] — Build 14002 (2026-12-17)
 

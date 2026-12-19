@@ -6,7 +6,7 @@
     <a href="https://lofi.nextpoint.id/"><img src="https://img.shields.io/badge/Website-lofi.nextpoint.id-0071E3?style=flat-square" alt="Website" /></a>
     <img src="https://img.shields.io/badge/macOS-14.0%2B%20Sonoma-1D1D1F?style=flat-square" alt="macOS 14.0+" />
     <img src="https://img.shields.io/badge/Architecture-Universal%20(arm64%20%2B%20x86__64)-0F766E?style=flat-square" alt="Universal Binary" />
-    <a href="https://github.com/nextpoint-id/lofi/releases"><img src="https://img.shields.io/badge/Public%20Beta-v1.0.3%20(build%2014010)-2563EB?style=flat-square" alt="Latest Beta" /></a>
+    <a href="https://github.com/nextpoint-id/lofi/releases"><img src="https://img.shields.io/badge/Public%20Beta-v1.0.3%20(build%2014022)-2563EB?style=flat-square" alt="Latest Beta" /></a>
   </p>
   <p>
     <em>Official public hub for <strong>Lofi</strong> releases, changelogs, SHA-256 verification checksums, security/privacy notices, and community issue tracking.</em>
@@ -17,7 +17,7 @@
 
 ## What is Lofi?
 
-**Lofi** is a native Swift/SwiftUI dual-pane file manager for **macOS 14.0+** (~5.9 MB Universal Binary for Apple Silicon & Intel) designed for both **macOS newcomers** who miss Windows Explorer and **power users** who want dual-pane speed with native Finder ergonomics.
+**Lofi** is a native Swift/SwiftUI dual-pane file manager for **macOS 14.0+** (~6.7 MB Universal Binary for Apple Silicon & Intel) designed for both **macOS newcomers** who miss Windows Explorer and **power users** who want dual-pane speed with native Finder ergonomics.
 
 Instead of switching between multiple tools, Lofi brings local files, Cloud Drives, external volumes, and remote servers together in one lightweight window.
 
@@ -124,19 +124,21 @@ Instead of switching between multiple tools, Lofi brings local files, Cloud Driv
 
 | Attribute | Value |
 | --- | --- |
-| **Version** | `1.0.3` (`build 14010`) |
-| **Installer Package** | `Lofi-1.0.3-b14010.pkg` (~6.2 MB) |
-| **SHA-256** | `a7ec3f37c77095fb93f6caa2745e1b7510b9d47d55ec771643677674ea91bd2f` |
+| **Version** | `1.0.3` (`build 14022`) |
+| **Installer Package** | `Lofi-1.0.3-b14022.pkg` (~6.7 MB) |
+| **SHA-256 (`.pkg`)** | `bad5db69525afb31a309eb14222d606c77b8f7fae7f475ee0dfe1bbec4a89beb` |
+| **Silent Update Package** | `Lofi-1.0.3-b14022.zip` (~6.6 MB) |
+| **SHA-256 (`.zip`)** | `c0156982b1b8ba0d632ef822fbbc3dda817c96a0b56d7b4f36786401a971b5a1` |
 | **Compatibility** | macOS 14.0 Sonoma or later (Apple Silicon & Intel) |
 | **Website & Download** | [lofi.nextpoint.id](https://lofi.nextpoint.id/) |
 
 ### Verify Installer Integrity
 
-After downloading `Lofi-1.0.3-b14010.pkg` to `~/Downloads`, you can verify its SHA-256 checksum and inspect its payload before installing:
+After downloading `Lofi-1.0.3-b14022.pkg` to `~/Downloads`, you can verify its SHA-256 checksum and inspect its payload before installing:
 
 ```bash
-shasum -a 256 ~/Downloads/Lofi-1.0.3-b14010.pkg
-pkgutil --payload-files ~/Downloads/Lofi-1.0.3-b14010.pkg
+shasum -a 256 ~/Downloads/Lofi-1.0.3-b14022.pkg
+pkgutil --payload-files ~/Downloads/Lofi-1.0.3-b14022.pkg
 ```
 
 *(Because Lofi Public Beta builds are distributed directly ahead of the Mac App Store release, macOS Gatekeeper may ask you to click **Done** and choose **Open Anyway** under **System Settings → Privacy & Security** on first launch.)*
@@ -145,7 +147,7 @@ pkgutil --payload-files ~/Downloads/Lofi-1.0.3-b14010.pkg
 
 ## Public Beta Program (Pro Lifetime Reward)
 
-Lofi includes an automatic **14-day Pro Trial** with no account sign-up required.  
+Lofi includes an automatic **30-day Pro Trial** with no account sign-up required.  
 Early adopters who test Lofi in daily workflows and submit actionable bug reports or UI/UX improvement notes via **Help → Report a Bug / Error...** inside the app (or via [GitHub Issues](https://github.com/nextpoint-id/lofi/issues)) are eligible to receive a **complimentary Pro Lifetime License + Free Updates Forever**.
 
 ---
