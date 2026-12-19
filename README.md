@@ -6,7 +6,7 @@
     <a href="https://lofi.nextpoint.id/"><img src="https://img.shields.io/badge/Website-lofi.nextpoint.id-0071E3?style=flat-square" alt="Website" /></a>
     <img src="https://img.shields.io/badge/macOS-14.0%2B%20Sonoma-1D1D1F?style=flat-square" alt="macOS 14.0+" />
     <img src="https://img.shields.io/badge/Architecture-Universal%20(arm64%20%2B%20x86__64)-0F766E?style=flat-square" alt="Universal Binary" />
-    <a href="https://github.com/nextpoint-id/lofi/releases"><img src="https://img.shields.io/badge/Public%20Beta-v1.0.2%20(build%2014002)-2563EB?style=flat-square" alt="Latest Beta" /></a>
+    <a href="https://github.com/nextpoint-id/lofi/releases"><img src="https://img.shields.io/badge/Public%20Beta-v1.0.3%20(build%2014010)-2563EB?style=flat-square" alt="Latest Beta" /></a>
   </p>
   <p>
     <em>Official public hub for <strong>Lofi</strong> releases, changelogs, SHA-256 verification checksums, security/privacy notices, and community issue tracking.</em>
@@ -124,19 +124,19 @@ Instead of switching between multiple tools, Lofi brings local files, Cloud Driv
 
 | Attribute | Value |
 | --- | --- |
-| **Version** | `1.0.2` (`build 14002`) |
-| **Installer Package** | `Lofi-1.0.2-b14002.pkg` (~5.9 MB) |
-| **SHA-256** | `fd04974699b4e518b935696d6dc946ea552605f18217534e7180f803a06a1de3` |
+| **Version** | `1.0.3` (`build 14010`) |
+| **Installer Package** | `Lofi-1.0.3-b14010.pkg` (~6.2 MB) |
+| **SHA-256** | `a7ec3f37c77095fb93f6caa2745e1b7510b9d47d55ec771643677674ea91bd2f` |
 | **Compatibility** | macOS 14.0 Sonoma or later (Apple Silicon & Intel) |
 | **Website & Download** | [lofi.nextpoint.id](https://lofi.nextpoint.id/) |
 
 ### Verify Installer Integrity
 
-After downloading `Lofi-1.0.2-b14002.pkg` to `~/Downloads`, you can verify its SHA-256 checksum and inspect its payload before installing:
+After downloading `Lofi-1.0.3-b14010.pkg` to `~/Downloads`, you can verify its SHA-256 checksum and inspect its payload before installing:
 
 ```bash
-shasum -a 256 ~/Downloads/Lofi-1.0.2-b14002.pkg
-pkgutil --payload-files ~/Downloads/Lofi-1.0.2-b14002.pkg
+shasum -a 256 ~/Downloads/Lofi-1.0.3-b14010.pkg
+pkgutil --payload-files ~/Downloads/Lofi-1.0.3-b14010.pkg
 ```
 
 *(Because Lofi Public Beta builds are distributed directly ahead of the Mac App Store release, macOS Gatekeeper may ask you to click **Done** and choose **Open Anyway** under **System Settings → Privacy & Security** on first launch.)*

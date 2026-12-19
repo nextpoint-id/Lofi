@@ -10,17 +10,17 @@ Before running any downloaded `.pkg`, you can verify its cryptographic integrity
 
 ```bash
 # 1. Verify SHA-256 checksum
-shasum -a 256 ~/Downloads/Lofi-1.0.2-b14002.pkg
-# Expected (v1.0.2 build 14002):
-# fd04974699b4e518b935696d6dc946ea552605f18217534e7180f803a06a1de3
+shasum -a 256 ~/Downloads/Lofi-1.0.3-b14010.pkg
+# Expected (v1.0.3 build 14010):
+# a7ec3f37c77095fb93f6caa2745e1b7510b9d47d55ec771643677674ea91bd2f
 
 # 2. Inspect installer payload (installs Lofi.app into /Applications)
-pkgutil --payload-files ~/Downloads/Lofi-1.0.2-b14002.pkg
+pkgutil --payload-files ~/Downloads/Lofi-1.0.3-b14010.pkg
 ```
 
 ## Pre-App Store Code Signing Status
 
-Public Beta builds (`v1.0.2`) are currently distributed ahead of Mac App Store review using Hardened Runtime local signing (`codesign --options runtime`), meaning macOS Gatekeeper may require one-time confirmation in **System Settings → Privacy & Security → Open Anyway**.
+Public Beta builds (`v1.0.3`) are currently distributed ahead of Mac App Store review using Hardened Runtime local signing (`codesign --options runtime`), meaning macOS Gatekeeper may require one-time confirmation in **System Settings → Privacy & Security → Open Anyway**.
 
 ## Credential & Data Security
 
