@@ -141,7 +141,61 @@ shasum -a 256 ~/Downloads/Lofi-1.0.3-b14022.pkg
 pkgutil --payload-files ~/Downloads/Lofi-1.0.3-b14022.pkg
 ```
 
-*(Because Lofi Public Beta builds are distributed directly ahead of the Mac App Store release, macOS Gatekeeper may ask you to click **Done** and choose **Open Anyway** under **System Settings → Privacy & Security** on first launch.)*
+*(Because Lofi Public Beta builds are distributed directly ahead of the Mac App Store release, macOS Gatekeeper may ask you to click **Done** and choose **Open Anyway** under **System Settings → Privacy & Security** on first launch. Future updates install silently in-app via SHA-256 verified `.zip`.)*
+
+### Quick Terminal Install (No Gatekeeper Warning)
+
+```bash
+curl -fsSL https://lofi.nextpoint.id/app/install.sh | bash
+```
+
+<details>
+<summary><strong>📸 Visual Install Guide (8 Steps for First Launch on macOS)</strong></summary>
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/guidance/1.webp" width="240" alt="Step 1: Click Done" /><br />
+      <sub><strong>1. Click Done</strong><br />On the &ldquo;Not Opened&rdquo; warning, click <strong>Done</strong> (not <em>Move to Trash</em>).</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/guidance/2.webp" width="240" alt="Step 2: System Settings" /><br />
+      <sub><strong>2. Open System Settings</strong><br />Click the Apple menu (&#63743;) in the top-left corner, then select <strong>System Settings&hellip;</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/guidance/3.webp" width="320" alt="Step 3: Open Anyway" /><br />
+      <sub><strong>3. Privacy &amp; Security &rarr; Open Anyway</strong><br />Scroll to <em>Security</em> and click <strong>Open Anyway</strong>.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/guidance/4.webp" width="240" alt="Step 4: Confirm Open Anyway" /><br />
+      <sub><strong>4. Confirm Open Anyway</strong><br />Click <strong>Open Anyway</strong> once more in the confirmation dialog.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/guidance/5.webp" width="320" alt="Step 5: Continue Installer" /><br />
+      <sub><strong>5. Continue Installer</strong><br />In the <strong>Install Lofi</strong> wizard, click <strong>Continue</strong> and follow the prompts.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/guidance/6.webp" width="320" alt="Step 6: Close Installer" /><br />
+      <sub><strong>6. Installation Successful</strong><br />Click <strong>Close</strong> when setup completes.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/guidance/7.webp" width="240" alt="Step 7: Allow Downloads Access" /><br />
+      <sub><strong>7. Allow Downloads Access</strong><br />If macOS asks for Installer access to <strong>Downloads</strong>, click <strong>Allow</strong>.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./screenshots/guidance/8.webp" width="320" alt="Step 8: Open Lofi" /><br />
+      <sub><strong>8. Open Lofi</strong><br />Launch <strong>Lofi</strong> from Applications / Launchpad. Future updates install silently in-app!</sub>
+    </td>
+  </tr>
+</table>
+</details>
 
 ---
 
