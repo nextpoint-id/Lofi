@@ -1,63 +1,83 @@
 <div align="center">
-  <img src="./screenshots/lofi-logo.png" width="84" height="84" alt="Lofi Logo" />
+  <img src="./screenshots/lofi-logo.png" width="88" height="88" alt="Lofi Logo" />
   <h1>Lofi: Dual Pane Cloud &amp; Files</h1>
   <p><strong>Fast Local &amp; Remote Explorer for macOS</strong></p>
+
   <p>
     <a href="https://lofi.nextpoint.id/"><img src="https://img.shields.io/badge/Website-lofi.nextpoint.id-0071E3?style=flat-square" alt="Website" /></a>
     <img src="https://img.shields.io/badge/macOS-14.0%2B%20Sonoma-1D1D1F?style=flat-square" alt="macOS 14.0+" />
-    <img src="https://img.shields.io/badge/Architecture-Universal%20(arm64%20%2B%20x86__64)-0F766E?style=flat-square" alt="Universal Binary" />
-    <a href="https://github.com/nextpoint-id/lofi/releases"><img src="https://img.shields.io/badge/Public%20Beta-v1.0.3%20(build%2014022)-2563EB?style=flat-square" alt="Latest Beta" /></a>
+    <img src="https://img.shields.io/badge/Universal-arm64%20%2B%20x86__64-0F766E?style=flat-square" alt="Universal Binary" />
+    <a href="https://github.com/nextpoint-id/lofi/releases"><img src="https://img.shields.io/badge/Beta-v1.0.3%20(build%2014022)-2563EB?style=flat-square" alt="Latest Beta" /></a>
+    <img src="https://img.shields.io/badge/Trial-30--Day%20Pro-475569?style=flat-square" alt="30-Day Pro Trial" />
   </p>
+
   <p>
-    <em>Official public hub for <strong>Lofi</strong> releases, changelogs, SHA-256 verification checksums, security/privacy notices, and community issue tracking.</em>
+    <a href="https://lofi.nextpoint.id/#install"><strong>Download Free Beta (.pkg)</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://github.com/nextpoint-id/lofi/releases">GitHub Releases</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#features">Features</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#visual-install-guide">Install Guide</a>
+    &nbsp;&middot;&nbsp;
+    <a href="./CHANGELOG.md">Changelog</a>
   </p>
 </div>
 
 ---
 
-## What is Lofi?
+**Lofi** is a native Swift/SwiftUI dual-pane file manager for **macOS 14.0+** (`~6.7 MB` Universal Binary for Apple Silicon & Intel). It brings together **local folders, Cloud Drives, external volumes, and SFTP/FTPS/FTP servers** inside one lightweight window—built for both macOS newcomers who prefer Windows Explorer ergonomics and power users who need dual-pane speed.
 
-**Lofi** is a native Swift/SwiftUI dual-pane file manager for **macOS 14.0+** (~6.7 MB Universal Binary for Apple Silicon & Intel) designed for both **macOS newcomers** who miss Windows Explorer and **power users** who want dual-pane speed with native Finder ergonomics.
+<p align="center">
+  <img src="./screenshots/2.webp" alt="Lofi Win 10 Classic Ribbon Skin — Home Ribbon, Live Preview &amp; Tags" width="100%" />
+</p>
 
-Instead of switching between multiple tools, Lofi brings local files, Cloud Drives, external volumes, and remote servers together in one lightweight window.
+---
 
-![Lofi Win 10 Classic Ribbon Skin — Home Ribbon, Live Preview & Tags](./screenshots/2.webp)
+## Switch Between 3 Skins Instantly
 
-### Live Action Demos
+Keep every open tab, folder, and remote server session intact while switching between familiar layouts at any time.
+
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <img src="./screenshots/8-1.webp" alt="Native Finder Skin" /><br />
+      <strong>Native Finder</strong><br />
+      <sub>Clean macOS sidebar, dual-pane &amp; multi-tab</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <img src="./screenshots/8-2.webp" alt="Win 10 Classic Ribbon Skin" /><br />
+      <strong>Win 10 Classic</strong><br />
+      <sub>Default skin with Home &amp; View Ribbon</sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <img src="./screenshots/8-3.webp" alt="Win 11 Tabs Skin" /><br />
+      <strong>Win 11 Tabs</strong><br />
+      <sub>Modern command bar &amp; rounded tabs</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Live Action Demos
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="./screenshots/moving_files.webp" alt="Live Demo: Cross-Pane Drag &amp; Drop" /><br />
-      <sub><strong>Cross-Pane Drag &amp; Drop</strong> · Move or copy items directly between split panels</sub>
+      <sub><strong>Cross-Pane Drag &amp; Drop</strong> &middot; Move or copy items directly between split panels</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./screenshots/disk-scan.webp" alt="Live Demo: Multi-Core Disk Scanner" /><br />
-      <sub><strong>Multi-Core Disk Scanner</strong> · Real-time animated storage scan &amp; breakdown</sub>
+      <sub><strong>Multi-Core Disk Scanner</strong> &middot; Real-time animated storage scan &amp; breakdown</sub>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>📸 Expand Full Screenshot Gallery (11 More Views: All 3 Skins, Dual-Pane, Cloud &amp; SFTP)</strong></summary>
+<summary><strong>Expand Full Screenshot Gallery (8 More Views: Dual-Pane, Gallery, Cloud &amp; SFTP)</strong></summary>
 <br />
-
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <img src="./screenshots/8-1.webp" alt="Native Finder Skin" /><br />
-      <sub><strong>Native Finder Skin</strong></sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <img src="./screenshots/8-2.webp" alt="Win 10 Classic Ribbon Skin" /><br />
-      <sub><strong>Win 10 Classic Skin</strong></sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <img src="./screenshots/8-3.webp" alt="Win 11 Tabs Skin" /><br />
-      <sub><strong>Win 11 Tabs Skin</strong></sub>
-    </td>
-  </tr>
-</table>
 
 <table>
   <tr>
@@ -67,7 +87,7 @@ Instead of switching between multiple tools, Lofi brings local files, Cloud Driv
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./screenshots/4.webp" alt="View Ribbon + Dual-Pane 2 Tree" /><br />
-      <sub><strong>2. View Ribbon &amp; Dual-Pane (2 Panes · 2 Trees)</strong><br />Two independent folder trees with Zoom, Extensions &amp; Compare toggles.</sub>
+      <sub><strong>2. View Ribbon &amp; Dual-Pane (2 Panes &middot; 2 Trees)</strong><br />Two independent folder trees with Zoom, Extensions &amp; Compare toggles.</sub>
     </td>
   </tr>
   <tr>
@@ -103,45 +123,73 @@ Instead of switching between multiple tools, Lofi brings local files, Cloud Driv
 </table>
 
 <p align="center">
-  Want an interactive slide-by-slide carousel? View it on <a href="https://lofi.nextpoint.id/#gallery"><strong>lofi.nextpoint.id/#gallery</strong></a>.
+  Interactive carousel available at <a href="https://lofi.nextpoint.id/#gallery"><strong>lofi.nextpoint.id/#gallery</strong></a>.
 </p>
 </details>
 
 ---
 
+<a id="features"></a>
 ## Core Highlights
 
-- **3 Instant Visual Skins (`⌘K` / Switcher):** Switch seamlessly between **Finder**, **Win Classic Ribbon**, and **Win 11 Tabs** without closing your active tabs, folders, or remote sessions.
-- **Dual-Pane & Multi-Tab Workspace:** Choose `1 Pane`, `2 Pane • 1 Tree`, or `2 Pane • 2 Tree`, swap panes instantly, open new tabs directly from `Home`, and inspect folders side-by-side (`Compare`).
-- **Muscle-Memory Shortcuts:** `Enter` to open files/folders, `⌘X` / `⌘V` Cut & Paste, `F2` / slow-click inline rename (with smart extension preservation), Batch Rename, Undo/Redo (`⌘Z`), and Gallery view inline rename.
-- **Cloud Drive Integration:** Direct sidebar & folder-tree support for **iCloud Drive**, **Google Drive**, **OneDrive**, and **Dropbox**, including provider-specific right-click actions.
-- **Built-In SFTP / FTPS / FTP Client:** Connect to remote servers side-by-side with local folders using macOS Keychain-encrypted credentials and a Pause/Resume transfer queue.
-- **Power Utilities & Safe Drive Controls:** Multi-core **Disk Scanner**, **SHA-256 Duplicate Finder**, **Git** & **AI Skills** panels, plus safe **Rename / Format (non-system) / Eject** for USB flash drives and external SSDs.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Dual-Pane &amp; Multi-Tab Workspace</strong><br />
+      Switch between <code>1 Pane</code>, <code>2 Pane &bull; 1 Tree</code>, and <code>2 Pane &bull; 2 Tree</code>. Open tabs directly from <code>Home</code>, swap panes, and compare folders side-by-side.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Familiar Muscle-Memory Shortcuts</strong><br />
+      <code>Enter</code> to open, <code>&#8984;X</code> / <code>&#8984;V</code> Cut &amp; Paste, <code>F2</code> inline rename with extension preservation, Batch Rename, and serialized Undo/Redo (<code>&#8984;Z</code>).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Cloud Drive &amp; Network Integration</strong><br />
+      Direct sidebar &amp; folder-tree access for <strong>iCloud Drive</strong>, <strong>Google Drive</strong>, <strong>OneDrive</strong>, and <strong>Dropbox</strong>, plus AirDrop and Local Network discovery.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Built-In SFTP / FTPS / FTP Client</strong><br />
+      Browse remote servers alongside local folders with macOS Keychain-encrypted credentials, transfer queue, and Pause/Resume support.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Disk Scanner &amp; Duplicate Finder</strong><br />
+      Multi-core storage breakdown chart, largest-folder inspector, and SHA-256 content-based duplicate file cleanup.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Safe External Drive Controls &amp; Updates</strong><br />
+      Rename, Format (non-system drives only), and Eject USB/SSD volumes, plus silent SHA-256 verified in-app auto-updates.
+    </td>
+  </tr>
+</table>
+
+### Lofi vs. Native macOS Finder
+
+| Capability | Native Finder | Lofi |
+| --- | :---: | :---: |
+| Dual-Pane Split View (1 or 2 Folder Trees) | — | Included |
+| Instant Skin Switcher (Finder / Win 10 / Win 11) | — | Included |
+| True Cut &amp; Paste (`⌘X` / `⌘V`) | `⌘⌥V` Move only | Included |
+| Built-in SFTP / FTPS / FTP Client | Read-only FTP | Full Read/Write |
+| Folder Compare &amp; Multi-Select Batch Rename | Basic | Included |
+| Disk Usage Scanner &amp; SHA-256 Duplicate Finder | — | Included |
+| 6-Step Interactive Feature Tour &amp; Cloud Clamping | — | Included |
 
 ---
 
-## Latest Public Beta Build
+## Download Latest Public Beta
 
 | Attribute | Value |
 | --- | --- |
 | **Version** | `1.0.3` (`build 14022`) |
-| **Installer Package** | `Lofi-1.0.3-b14022.pkg` (~6.7 MB) |
+| **Installer Package** | `Lofi-1.0.3-b14022.pkg` (`~6.7 MB`) |
 | **SHA-256 (`.pkg`)** | `bad5db69525afb31a309eb14222d606c77b8f7fae7f475ee0dfe1bbec4a89beb` |
-| **Silent Update Package** | `Lofi-1.0.3-b14022.zip` (~6.6 MB) |
+| **Silent Update Package** | `Lofi-1.0.3-b14022.zip` (`~6.6 MB`) |
 | **SHA-256 (`.zip`)** | `c0156982b1b8ba0d632ef822fbbc3dda817c96a0b56d7b4f36786401a971b5a1` |
-| **Compatibility** | macOS 14.0 Sonoma or later (Apple Silicon & Intel) |
-| **Website & Download** | [lofi.nextpoint.id](https://lofi.nextpoint.id/) |
-
-### Verify Installer Integrity
-
-After downloading `Lofi-1.0.3-b14022.pkg` to `~/Downloads`, you can verify its SHA-256 checksum and inspect its payload before installing:
-
-```bash
-shasum -a 256 ~/Downloads/Lofi-1.0.3-b14022.pkg
-pkgutil --payload-files ~/Downloads/Lofi-1.0.3-b14022.pkg
-```
-
-*(Because Lofi Public Beta builds are distributed directly ahead of the Mac App Store release, macOS Gatekeeper may ask you to click **Done** and choose **Open Anyway** under **System Settings → Privacy & Security** on first launch. Future updates install silently in-app via SHA-256 verified `.zip`.)*
+| **Compatibility** | macOS 14.0 Sonoma or later (Apple Silicon &amp; Intel) |
+| **Official Website** | [lofi.nextpoint.id](https://lofi.nextpoint.id/) |
 
 ### Quick Terminal Install (No Gatekeeper Warning)
 
@@ -149,8 +197,19 @@ pkgutil --payload-files ~/Downloads/Lofi-1.0.3-b14022.pkg
 curl -fsSL https://lofi.nextpoint.id/app/install.sh | bash
 ```
 
+### Verify `.pkg` Integrity Manually
+
+```bash
+shasum -a 256 ~/Downloads/Lofi-1.0.3-b14022.pkg
+pkgutil --payload-files ~/Downloads/Lofi-1.0.3-b14022.pkg
+```
+
+> [!NOTE]
+> Because Lofi Public Beta builds are distributed directly ahead of the Mac App Store release, macOS Gatekeeper may ask you to click **Done** and choose **Open Anyway** under **System Settings → Privacy & Security** on first launch. All future updates install silently inside the app via SHA-256 verified `.zip` packages.
+
+<a id="visual-install-guide"></a>
 <details>
-<summary><strong>📸 Visual Install Guide (8 Steps for First Launch on macOS)</strong></summary>
+<summary><strong>Visual Install Guide (8 Steps for First Launch on macOS)</strong></summary>
 <br />
 
 <table>
@@ -161,7 +220,7 @@ curl -fsSL https://lofi.nextpoint.id/app/install.sh | bash
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./screenshots/guidance/2.webp" width="240" alt="Step 2: System Settings" /><br />
-      <sub><strong>2. Open System Settings</strong><br />Click the Apple menu (&#63743;) in the top-left corner, then select <strong>System Settings&hellip;</strong></sub>
+      <sub><strong>2. Open System Settings</strong><br />Click the Apple menu in the top-left corner, then select <strong>System Settings&hellip;</strong></sub>
     </td>
   </tr>
   <tr>
@@ -191,7 +250,7 @@ curl -fsSL https://lofi.nextpoint.id/app/install.sh | bash
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./screenshots/guidance/8.webp" width="320" alt="Step 8: Open Lofi" /><br />
-      <sub><strong>8. Open Lofi</strong><br />Launch <strong>Lofi</strong> from Applications / Launchpad. Future updates install silently in-app!</sub>
+      <sub><strong>8. Open Lofi</strong><br />Launch <strong>Lofi</strong> from Applications / Launchpad. Future updates install silently in-app.</sub>
     </td>
   </tr>
 </table>
@@ -199,10 +258,11 @@ curl -fsSL https://lofi.nextpoint.id/app/install.sh | bash
 
 ---
 
-## Public Beta Program (Pro Lifetime Reward)
+## Public Beta Program
 
-Lofi includes an automatic **30-day Pro Trial** with no account sign-up required.  
-Early adopters who test Lofi in daily workflows and submit actionable bug reports or UI/UX improvement notes via **Help → Report a Bug / Error...** inside the app (or via [GitHub Issues](https://github.com/nextpoint-id/lofi/issues)) are eligible to receive a **complimentary Pro Lifetime License + Free Updates Forever**.
+> [!TIP]
+> **Automatic 30-Day Pro Trial — No Account Required.**
+> Early adopters who submit actionable bug reports or UI/UX feedback via **Help → Report a Bug / Error...** inside Lofi (or via [GitHub Issues](https://github.com/nextpoint-id/lofi/issues)) are eligible for a **complimentary Pro Lifetime License + Free Updates Forever**.
 
 ---
 
@@ -216,5 +276,5 @@ Early adopters who test Lofi in daily workflows and submit actionable bug report
 ---
 
 <p align="center">
-  Built with Swift &amp; SwiftUI by <strong>Nextpoint Media</strong> · <a href="https://lofi.nextpoint.id/">lofi.nextpoint.id</a> · <a href="mailto:lofi@nextpoint.id">lofi@nextpoint.id</a>
+  Built with Swift &amp; SwiftUI by <strong>Nextpoint Media</strong> &middot; <a href="https://lofi.nextpoint.id/">lofi.nextpoint.id</a> &middot; <a href="mailto:lofi@nextpoint.id">lofi@nextpoint.id</a>
 </p>
