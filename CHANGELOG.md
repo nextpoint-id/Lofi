@@ -4,6 +4,12 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
+## [1.0.3] — Build 14025 (2026-12-22)
+
+- **Smooth Cross-Skin `Ctrl+Scroll` View Zoom:** Centralized the scroll-wheel zoom monitor per window (with deferred view-mode mutations and a persistent non-structural HUD overlay) so switching between **Finder**, **Win 10 Classic**, and **Win 11 Tabs** zooms smoothly in both directions without getting stuck, plus added **Extra Large Icons (96pt)** to the zoom sequence.
+- **Faster & Safer Drive Eject:** Releases open Preview Pane selections, Quick Look panels, Get Info sheets, and folder watchers before calling `unmountAndEjectDevice`, with immediate *Ejecting...* feedback and clear English *safe to unplug* confirmation.
+- **Hardened Format Drive:** Added fail-closed external drive checks, format allowlist, FAT32 name validation (max 11 characters), sheet dismissal lock while formatting, and completion toast feedback.
+
 ## [1.0.3] — Build 14022 (2026-12-19)
 
 - **FTP Upload & Remote Folder Creation Fix:** Removed the unsupported `--ftp-pasv` flag from remote `curl` calls so FTP uploads, downloads, new folder creation, rename, and delete work cleanly again.
