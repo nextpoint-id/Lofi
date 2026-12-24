@@ -4,6 +4,15 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
+## [1.2.5] — Build 14037 (2026-12-24)
+
+- **Ultra-Fast Folder Navigation & Caching:** Implemented stale-while-revalidate in-memory directory caching (`directoryCache`), eliminated redundant per-file `attributesOfItem` syscalls during directory listing, moved custom icon position & recent folder persistence off the main thread, and expanded icon/thumbnail caches for instant Back/Forward/Up navigation and 60fps scrolling.
+- **Direct Archive Browser & Multi-Format Compression:** Double-click any `.zip`, `.7z`, `.rar`, `.tar`, `.tar.gz`, `.tgz`, `.tar.bz2`, or `.tar.xz` archive to browse, preview, and extract entries directly inside Lofi without launching external apps. Added a Compress submenu supporting `ZIP`, `7-Zip`, `TAR.GZ`, and conditional `RAR` (when `rar` CLI is installed).
+- **Batch Rename & Tab Session Restore:** Added a multi-file **Batch Rename** tool (Find & Replace, Prefix/Suffix, Numbering, Case formatting with live preview) and automatic open-tab session persistence across launches.
+- **Finder Skin Editable Path Bar:** Added a one-click Path Bar toggle in the Finder pane header (`⌥⌘P`) plus click-to-edit address input and one-click Copy Path button matching Win 10 & Win 11 skins.
+- **Win 11 Address Bar & Feature Tour Polish:** Fixed Win 11 breadcrumb auto-scrolling and click-to-edit path bar, fixed Feature Tour highlight alignment in windowed mode, added self-paste/drop recursion guards, and streamlined the macOS menu bar.
+- **Free Version & Anti-Reset Trial Protection:** Updated post-trial badge to **Free Version** with Pro upgrade prompt and added hardware-bound server trial sync alongside local backup.
+
 ## [1.0.3] — Build 14025 (2026-12-22)
 
 - **Smooth Cross-Skin `Ctrl+Scroll` View Zoom:** Centralized the scroll-wheel zoom monitor per window (with deferred view-mode mutations and a persistent non-structural HUD overlay) so switching between **Finder**, **Win 10 Classic**, and **Win 11 Tabs** zooms smoothly in both directions without getting stuck, plus added **Extra Large Icons (96pt)** to the zoom sequence.
