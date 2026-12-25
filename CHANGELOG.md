@@ -21,7 +21,7 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 - **FTP Upload & Remote Folder Creation Fix:** Removed the unsupported `--ftp-pasv` flag from remote `curl` calls so FTP uploads, downloads, new folder creation, rename, and delete work cleanly again.
 - **Silent In-App Auto-Update:** Updates now swap the app bundle silently in the background via a SHA-256 verified `.zip` package and relaunch automatically (**Update & Restart App**), with `.pkg` fallback only when needed.
-- **Default Win 10 Skin & 30-Day Pro Trial:** New installs start on the Win 10 Classic Ribbon skin with a 30-day Pro Trial (falling back cleanly to native Finder after expiry), plus an interactive 6-step **Feature Tour** (`Help → Feature Tour`).
+- **Default Win 10 Skin & 30-Day Full Pro Access:** New installs start on the Win 10 Classic Ribbon skin with 30 days of free Full Pro access (falling back cleanly to native Finder after 30 days), plus an interactive 6-step **Feature Tour** (`Help → Feature Tour`).
 - **Favorites, Tree & Cloud Navigation Fixes:** Added Favorites support across skins, moved AirDrop under Network, clamped `Up` navigation at Cloud Drive roots, and aligned preview pane borders and soft tab styles across Finder and Win 10.
 - **Finder-Parity Delete & Replace Fixes:** Local deletions move to Trash immediately with `⌘Z` Undo (while remote and Trash deletions ask confirmation), and choosing **Replace** on a file conflict now overwrites cleanly without adding a `" copy"` suffix.
 - **Stability & Security Audit:** Fixed dual-pane `Undo`/`Redo` serialization, folder tree deletion safeguards, multi-select Batch Rename in Win 11, and Trash permission reload after app reactivation.

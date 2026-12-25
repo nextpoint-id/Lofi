@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/macOS-14.0%2B%20Sonoma-1D1D1F?style=flat-square" alt="macOS 14.0+" />
     <img src="https://img.shields.io/badge/Universal-arm64%20%2B%20x86__64-0F766E?style=flat-square" alt="Universal Binary" />
     <a href="https://github.com/nextpoint-id/lofi/releases"><img src="https://img.shields.io/badge/Beta-v1.2.5%20(build%2014043)-2563EB?style=flat-square" alt="Latest Beta" /></a>
-    <img src="https://img.shields.io/badge/Trial-30--Day%20Pro-475569?style=flat-square" alt="30-Day Pro Trial" />
+    <img src="https://img.shields.io/badge/Free-30--Day%20Full%20Pro-16A34A?style=flat-square" alt="30-Day Full Pro Free" />
   </p>
 
   <p>
@@ -258,11 +258,13 @@ pkgutil --payload-files ~/Downloads/Lofi-1.2.5-b14043.pkg
 
 ---
 
-## Public Beta Program
+## Free 30-Day Full Pro & Licensing
 
 > [!TIP]
-> **Automatic 30-Day Pro Trial — No Account Required.**
-> Early adopters who submit actionable bug reports or UI/UX feedback via **Help → Report a Bug / Error...** inside Lofi (or via [GitHub Issues](https://github.com/nextpoint-id/lofi/issues)) are eligible for a **complimentary Pro Lifetime License + Free Updates Forever**.
+> **30 Days Full Pro Free — No Sign-Up, No Credit Card, 100% Ad-Free (Free & Pro).**
+> Every install starts with **30 days of unrestricted Lofi Pro** so you can experience every workflow at your own pace. Afterward, **Lofi Free Version** remains free forever and completely ad-free (Finder skin, Dual-Pane, 1 remote server, Disk Scanner & Git), or you can upgrade once to **Lofi Pro (1 Mac • Lifetime)** anytime to keep all Pro features unlocked.
+>
+> Early adopters who submit actionable bug reports or UI/UX feedback via **Help → Report a Bug / Error...** inside Lofi (or via [GitHub Issues](https://github.com/nextpoint-id/lofi/issues)) are also eligible for a **complimentary Pro Lifetime License**.
 
 ---
 

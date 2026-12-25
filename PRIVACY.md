@@ -11,7 +11,7 @@ Lofi manages local folders, external drives, Cloud Drive directories, and remote
 Server credentials added for `SFTP`, `FTPS`, or `FTP` are encrypted and stored locally inside your **macOS Keychain**. They never leave your machine except when authenticating directly with the remote server you configured.
 
 ## 3. Minimal Telemetry & License Checks
-To deliver Public Beta updates and validate optional Pro Trial / License activation, Lofi exchanges only minimal technical metadata with `https://lofi.nextpoint.id/app/`:
+To deliver Public Beta updates and validate optional Pro access / License activation, Lofi exchanges only minimal technical metadata with `https://lofi.nextpoint.id/app/`:
 - Anonymous random installation UUID (`Install ID`)
 - App version & build number (e.g., `1.0.1 (14036)`)
 - macOS version, CPU architecture (`arm64` / `x86_64`), and active skin name
