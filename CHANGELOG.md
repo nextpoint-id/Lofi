@@ -4,7 +4,7 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
-## [1.2.5] — Build 14045 (2026-12-25)
+## [1.2.5] — Build 14046 (2026-12-25)
 
 - **Ultra-Fast Folder Navigation & Caching:** Implemented stale-while-revalidate in-memory directory caching, reduced per-file syscalls during folder listing, off-main-thread preference persistence, and expanded icon/thumbnail caches for instant Back/Forward/Up navigation and 60fps scrolling.
 - **Built-in `Extract To...`, Live Extract Progress & Zipped Folder Icons:** Double-click `.zip`, `.7z`, `.rar`, `.tar`, `.tar.gz`, `.tgz`, `.tar.bz2`, and `.tar.xz` archives to browse, preview, and extract directly inside Lofi. Added an in-app `Extract To...` destination picker, live extract progress bar, unified zipped-folder archive icons, and a Compress submenu (`ZIP`, `7-Zip`, `TAR.GZ`, and conditional `RAR`).
