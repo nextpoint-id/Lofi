@@ -4,14 +4,12 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
-## [1.2.5] — Build 14037 (2026-12-24)
+## [1.2.5] — Build 14043 (2026-12-25)
 
-- **Ultra-Fast Folder Navigation & Caching:** Implemented stale-while-revalidate in-memory directory caching (`directoryCache`), eliminated redundant per-file `attributesOfItem` syscalls during directory listing, moved custom icon position & recent folder persistence off the main thread, and expanded icon/thumbnail caches for instant Back/Forward/Up navigation and 60fps scrolling.
-- **Direct Archive Browser & Multi-Format Compression:** Double-click any `.zip`, `.7z`, `.rar`, `.tar`, `.tar.gz`, `.tgz`, `.tar.bz2`, or `.tar.xz` archive to browse, preview, and extract entries directly inside Lofi without launching external apps. Added a Compress submenu supporting `ZIP`, `7-Zip`, `TAR.GZ`, and conditional `RAR` (when `rar` CLI is installed).
-- **Batch Rename & Tab Session Restore:** Added a multi-file **Batch Rename** tool (Find & Replace, Prefix/Suffix, Numbering, Case formatting with live preview) and automatic open-tab session persistence across launches.
-- **Finder Skin Editable Path Bar:** Added a one-click Path Bar toggle in the Finder pane header (`⌥⌘P`) plus click-to-edit address input and one-click Copy Path button matching Win 10 & Win 11 skins.
-- **Win 11 Address Bar & Feature Tour Polish:** Fixed Win 11 breadcrumb auto-scrolling and click-to-edit path bar, fixed Feature Tour highlight alignment in windowed mode, added self-paste/drop recursion guards, and streamlined the macOS menu bar.
-- **Free Version & Anti-Reset Trial Protection:** Updated post-trial badge to **Free Version** with Pro upgrade prompt and added hardware-bound server trial sync alongside local backup.
+- **Ultra-Fast Folder Navigation & Caching:** Implemented stale-while-revalidate in-memory directory caching, reduced per-file syscalls during folder listing, off-main-thread preference persistence, and expanded icon/thumbnail caches for instant Back/Forward/Up navigation and 60fps scrolling.
+- **Direct Archive Browser, Multi-Format Compression & Zipped Folder Icons:** Double-click `.zip`, `.7z`, `.rar`, `.tar`, `.tar.gz`, `.tgz`, `.tar.bz2`, and `.tar.xz` archives to browse, preview, and extract directly inside Lofi. Added `Extract To...` destination folder picker, live extract progress bar, unified yellow zipped-folder archive icons, and a Compress submenu (`ZIP`, `7-Zip`, `TAR.GZ`, and conditional `RAR`).
+- **Batch Rename & Tab Session Restore:** Added multi-file **Batch Rename** with live preview and automatic open-tab session restore across launches.
+- **Finder & Win 11 UX Polish:** Added an editable/copyable Path Bar toggle (`⌥⌘P`) in the Finder skin, moved Undo & Redo ergonomically into the Win 11 Command Bar beside file-editing actions, fixed Win 11 breadcrumb auto-scrolling, and improved Feature Tour alignment.
 
 ## [1.0.3] — Build 14025 (2026-12-22)
 
