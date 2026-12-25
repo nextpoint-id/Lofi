@@ -4,11 +4,12 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
-## [1.2.5] — Build 14043 (2026-12-25)
+## [1.2.5] — Build 14045 (2026-12-25)
 
 - **Ultra-Fast Folder Navigation & Caching:** Implemented stale-while-revalidate in-memory directory caching, reduced per-file syscalls during folder listing, off-main-thread preference persistence, and expanded icon/thumbnail caches for instant Back/Forward/Up navigation and 60fps scrolling.
-- **Direct Archive Browser, Multi-Format Compression & Zipped Folder Icons:** Double-click `.zip`, `.7z`, `.rar`, `.tar`, `.tar.gz`, `.tgz`, `.tar.bz2`, and `.tar.xz` archives to browse, preview, and extract directly inside Lofi. Added `Extract To...` destination folder picker, live extract progress bar, unified yellow zipped-folder archive icons, and a Compress submenu (`ZIP`, `7-Zip`, `TAR.GZ`, and conditional `RAR`).
-- **Batch Rename & Tab Session Restore:** Added multi-file **Batch Rename** with live preview and automatic open-tab session restore across launches.
+- **Built-in `Extract To...`, Live Extract Progress & Zipped Folder Icons:** Double-click `.zip`, `.7z`, `.rar`, `.tar`, `.tar.gz`, `.tgz`, `.tar.bz2`, and `.tar.xz` archives to browse, preview, and extract directly inside Lofi. Added an in-app `Extract To...` destination picker, live extract progress bar, unified zipped-folder archive icons, and a Compress submenu (`ZIP`, `7-Zip`, `TAR.GZ`, and conditional `RAR`).
+- **Multi-Step Undo & Redo Hover History:** Hovering Undo or Redo reveals the latest file actions so you can jump back or forward multiple steps in one click across all skins.
+- **Batch Rename, Tab Session Restore & In-App Promo:** Added multi-file **Batch Rename** with live preview, automatic open-tab session restore, and non-intrusive in-app promo coupon support.
 - **Finder & Win 11 UX Polish:** Added an editable/copyable Path Bar toggle (`⌥⌘P`) in the Finder skin, moved Undo & Redo ergonomically into the Win 11 Command Bar beside file-editing actions, fixed Win 11 breadcrumb auto-scrolling, and improved Feature Tour alignment.
 
 ## [1.0.3] — Build 14025 (2026-12-22)
