@@ -64,11 +64,15 @@ Keep every open tab, folder, and remote server session intact while switching be
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <img src="./screenshots/moving_files.webp" alt="Live Demo: Cross-Pane Drag &amp; Drop" /><br />
       <sub><strong>Cross-Pane Drag &amp; Drop</strong> &middot; Move or copy items directly between split panels</sub>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
+      <img src="./screenshots/zip_extract.webp" alt="Live Demo: Browse, Extract &amp; Compress Archives" /><br />
+      <sub><strong>Built-in Archive Explorer</strong> &middot; Browse, extract &amp; compress ZIP, 7z, RAR, TAR</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
       <img src="./screenshots/disk-scan.webp" alt="Live Demo: Multi-Core Disk Scanner" /><br />
       <sub><strong>Multi-Core Disk Scanner</strong> &middot; Real-time animated storage scan &amp; breakdown</sub>
     </td>
