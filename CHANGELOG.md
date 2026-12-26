@@ -4,6 +4,14 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
+## [1.2.5] — Build 14054 (2026-12-26)
+
+- **Better First-Launch Layout:** Fresh installs now open directly in **2 Pane • 2 Tree** mode with an ideal, unclipped window size (`1360×820` or screen-fitted).
+- **Refined Explorer-10 Folder Icons:** Updated folder icons in the Explorer-10 skin for a more authentic Windows Explorer look.
+- **Cleaner Skin Names:** Skin options are now simplified to **Finder**, **Explorer-10**, and **Explorer-11**.
+- **Photos Library Protection:** Prevents accidental rename, copy, cut, delete, or tag actions on `Photos Library` across all skins.
+- **Accurate Initial Skin Sync:** Fixed initial active skin reporting on first launch.
+
 ## [1.2.5] — Build 14052 (2026-12-26)
 
 - **Smooth `Ctrl + Scroll` Zoom (Zero Thumbnail Flicker):** Icon resizing (`36pt–112pt`) now scales continuously and smoothly like Windows Explorer, with fixed-bucket synchronous thumbnail caching to eliminate gray icon flashes.
