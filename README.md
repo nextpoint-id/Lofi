@@ -256,13 +256,18 @@ pkgutil --payload-files ~/Downloads/Lofi-1.2.5-b14047.pkg
 </table>
 </details>
 
+> [!TIP]
+> **Daily Workflow Tip — Keep Lofi in Your Mac Dock:** Right-click the **Lofi** icon in your Dock and choose **Options → Keep in Dock** (and optionally **Open at Login**) so it is always ready as your everyday file manager.
+>
+> <img src="./screenshots/keep_in_dock.webp" width="360" alt="Right-click Lofi in Dock -> Options -> Keep in Dock" />
+
 ---
 
 ## Free 30-Day Full Pro & Licensing
 
 > [!TIP]
-> **30 Days Full Pro Free — No Sign-Up, No Credit Card, 100% Ad-Free (Free & Pro).**
-> Every install starts with **30 days of unrestricted Lofi Pro** so you can experience every workflow at your own pace. Afterward, **Lofi Free Version** remains free forever and completely ad-free (Finder skin, Dual-Pane, 1 remote server, Disk Scanner & Git), or you can upgrade once to **Lofi Pro (1 Mac • Lifetime)** anytime to keep all Pro features unlocked.
+> **30 Days Full Pro Free — No Sign-Up, No Credit Card Required.**
+> Every install starts with **30 days of unrestricted Lofi Pro** so you can experience every workflow at your own pace. Afterward, **Lofi Free Version** remains free forever (Finder skin, Dual-Pane, 1 remote server, Disk Scanner & Git), or you can upgrade once to **Lofi Pro (1 Mac • Lifetime)** anytime to keep all Pro features unlocked.
 >
 > Early adopters who submit actionable bug reports or UI/UX feedback via **Help → Report a Bug / Error...** inside Lofi (or via [GitHub Issues](https://github.com/nextpoint-id/lofi/issues)) are also eligible for a **complimentary Pro Lifetime License**.
 
