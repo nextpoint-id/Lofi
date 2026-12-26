@@ -4,6 +4,14 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
+## [1.2.5] — Build 14052 (2026-12-26)
+
+- **Smooth `Ctrl + Scroll` Zoom (Zero Thumbnail Flicker):** Icon resizing (`36pt–112pt`) now scales continuously and smoothly like Windows Explorer, with fixed-bucket synchronous thumbnail caching to eliminate gray icon flashes.
+- **Switchable Shortcut Key (`⌘ Command` ↔ `⌃ Control`):** Added a **Primary Shortcut Key** setting in **Lofi → Settings…** (`⌘,`) to toggle between macOS Style (`⌘C/X/V`) and Windows Style (`Ctrl+C/X/V`) across menus, handlers, and tooltips.
+- **Smarter & Safer Duplicate Finder:** Added Quick Look **Preview**, **Auto-Select Copies**, **Keep-1** protection guard, and batch **Move to Trash**.
+- **Visual Cut Feedback & Quick Cancel:** Cut items (`⌘X` / `Ctrl+X`) appear dimmed; press `Esc` or start a Rename anytime to cancel.
+- **Protected Apple Libraries & Polish:** Cleaner `Photos Library` display with Copy/Cut/Delete/Tag safely disabled, 1-level expanded Folder Tree default for new installs, `Undo`/`Redo` text labels in Win 11, `fn+F2` rename fix, and silent background temporary-file cleanup.
+
 ## [1.2.5] — Build 14047 (2026-12-25)
 
 - **Ultra-Fast Folder Navigation & Caching:** Implemented stale-while-revalidate in-memory directory caching, reduced per-file syscalls during folder listing, off-main-thread preference persistence, and expanded icon/thumbnail caches for instant Back/Forward/Up navigation and 60fps scrolling.
