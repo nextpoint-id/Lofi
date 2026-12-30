@@ -4,6 +4,11 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
+## [1.2.5] — Build 14055 (2026-12-28)
+
+- **Real-Time License & Status Sync:** Keeps app license state and server status synchronized automatically during background checks without requiring an app restart.
+- **Stability & Reliability Improvements:** Refined background telemetry and license validation handling for smoother, more reliable updates.
+
 ## [1.2.5] — Build 14054 (2026-12-26)
 
 - **Better First-Launch Layout:** Fresh installs now open directly in **2 Pane • 2 Tree** mode with an ideal, unclipped window size (`1360×820` or screen-fitted).
