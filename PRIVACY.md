@@ -13,8 +13,8 @@ Server credentials added for `SFTP`, `FTPS`, or `FTP` are encrypted and stored l
 ## 3. Minimal Telemetry & License Checks
 To deliver Public Beta updates and validate optional Pro access / License activation, Lofi exchanges only minimal technical metadata with `https://lofi.nextpoint.id/app/`:
 - Anonymous random installation UUID (`Install ID`)
-- App version & build number (e.g., `1.0.1 (14036)`)
-- macOS version, CPU architecture (`arm64` / `x86_64`), and active skin name
+- App version & build number (e.g., `1.3.1 (14066)`)
+- macOS version, CPU architecture (`arm64` / `x86_64`), active skin name, and pane layout mode (`1 Pane` / `2 Pane`)
 
 ## 4. In-App Bug Reports & Beta Feedback
 When you submit feedback via **Help → Report a Bug / Error...**, only the email address, message, screenshots you explicitly attach, and basic device/build diagnostics are sent to our support dashboard so we can fix the issue and deliver Beta Tester Pro Lifetime keys.

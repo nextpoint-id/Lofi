@@ -7,7 +7,7 @@
     <a href="https://lofi.nextpoint.id/"><img src="https://img.shields.io/badge/Website-lofi.nextpoint.id-0071E3?style=flat-square" alt="Website" /></a>
     <img src="https://img.shields.io/badge/macOS-14.0%2B%20Sonoma-1D1D1F?style=flat-square" alt="macOS 14.0+" />
     <img src="https://img.shields.io/badge/Universal-arm64%20%2B%20x86__64-0F766E?style=flat-square" alt="Universal Binary" />
-    <a href="https://github.com/nextpoint-id/lofi/releases"><img src="https://img.shields.io/badge/Beta-v1.2.5%20(build%2014054)-2563EB?style=flat-square" alt="Latest Beta" /></a>
+    <a href="https://github.com/nextpoint-id/lofi/releases"><img src="https://img.shields.io/badge/Beta-v1.3.1%20(build%2014066)-2563EB?style=flat-square" alt="Latest Beta" /></a>
     <img src="https://img.shields.io/badge/Free-30--Day%20Full%20Pro-16A34A?style=flat-square" alt="30-Day Full Pro Free" />
   </p>
 
@@ -187,11 +187,11 @@ Keep every open tab, folder, and remote server session intact while switching be
 
 | Attribute | Value |
 | --- | --- |
-| **Version** | `1.2.5` (`build 14054`) |
-| **Installer Package** | `Lofi-1.2.5-b14054.pkg` (`~6.8 MB`) |
-| **SHA-256 (`.pkg`)** | `2dfbc974f1431f42d1556dd6acdaef5a7745ffe7aad451a8cabc87ba0771194b` |
-| **Silent Update Package** | `Lofi-1.2.5-b14054.zip` (`~6.8 MB`) |
-| **SHA-256 (`.zip`)** | `f9bf0e02cd411d24fb9f525963442b411e42582340232a0fb38e54a2863b2626` |
+| **Version** | `1.3.1` (`build 14066`) |
+| **Installer Package** | `Lofi-1.3.1-b14066.pkg` (`~7.0 MB`) |
+| **SHA-256 (`.pkg`)** | `2ef78e89bca23da1283e470184b40252b5d5e68102284c2e32e0bfcf79fdd39c` |
+| **Silent Update Package** | `Lofi-1.3.1-b14066.zip` (`~7.0 MB`) |
+| **SHA-256 (`.zip`)** | `c2b97735f5c4a0c042b5fe570b4aa3f2529ca587acfd8c4cdc2e719a5d9de7c2` |
 | **Compatibility** | macOS 14.0 Sonoma or later (Apple Silicon &amp; Intel) |
 | **Official Website** | [lofi.nextpoint.id](https://lofi.nextpoint.id/) |
 
@@ -204,8 +204,8 @@ curl -fsSL https://lofi.nextpoint.id/app/install.sh | bash
 ### Verify `.pkg` Integrity Manually
 
 ```bash
-shasum -a 256 ~/Downloads/Lofi-1.2.5-b14054.pkg
-pkgutil --payload-files ~/Downloads/Lofi-1.2.5-b14054.pkg
+shasum -a 256 ~/Downloads/Lofi-1.3.1-b14066.pkg
+pkgutil --payload-files ~/Downloads/Lofi-1.3.1-b14066.pkg
 ```
 
 > [!NOTE]

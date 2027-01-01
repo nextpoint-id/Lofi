@@ -10,20 +10,20 @@ Before running any downloaded `.pkg`, you can verify its cryptographic integrity
 
 ```bash
 # 1. Verify SHA-256 checksum
-shasum -a 256 ~/Downloads/Lofi-1.2.5-b14047.pkg
-# Expected (v1.2.5 build 14047):
-# 1233f95c2e982bebc7fd30d68f329243c54e25f08bdb8fe06b07b1bb21dccabc
+shasum -a 256 ~/Downloads/Lofi-1.3.1-b14066.pkg
+# Expected (v1.3.1 build 14066):
+# 2ef78e89bca23da1283e470184b40252b5d5e68102284c2e32e0bfcf79fdd39c
 
-# Silent auto-update ZIP (v1.2.5 build 14047):
-# 29e4133a4f3b26bff66a6c50effde00e7306db205bb69ae63b970c0668ef015d
+# Silent auto-update ZIP (v1.3.1 build 14066):
+# c2b97735f5c4a0c042b5fe570b4aa3f2529ca587acfd8c4cdc2e719a5d9de7c2
 
 # 2. Inspect installer payload (installs Lofi.app into /Applications)
-pkgutil --payload-files ~/Downloads/Lofi-1.2.5-b14047.pkg
+pkgutil --payload-files ~/Downloads/Lofi-1.3.1-b14066.pkg
 ```
 
 ## Pre-App Store Code Signing Status
 
-Public Beta builds (`v1.2.5`) are currently distributed ahead of Mac App Store review using Hardened Runtime local signing (`codesign --options runtime`), meaning macOS Gatekeeper may require one-time confirmation in **System Settings → Privacy & Security → Open Anyway**.
+Public Beta builds (`v1.3.1`) are currently distributed ahead of Mac App Store review using Hardened Runtime local signing (`codesign --options runtime`), meaning macOS Gatekeeper may require one-time confirmation in **System Settings → Privacy & Security → Open Anyway**.
 
 ## Credential & Data Security
 
