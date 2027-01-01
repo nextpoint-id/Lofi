@@ -4,6 +4,14 @@ All notable public updates to **Lofi** (*Fast Local & Remote Explorer*) are docu
 
 ---
 
+## [1.3.1] — Build 14066 (2027-01-01)
+
+- **Quick Close Pane:** Added an `"×"` button to close either pane in Dual Pane mode across all skins (Finder, Explorer-10, and Explorer-11) for instant switching back to single-pane mode.
+- **Upgraded Disk Utility:** Added live scan percentage progress, drive health & format badges with quick Eject, Quick Look/Trash actions, subfolder drill-down, a new Quick Clean tab (Trash & app caches), category filters for Duplicate Files, plus a `"Hide Library & Hidden"` filter and Protected Folder safeguards.
+- **Smart Favorites Sync:** Renaming a favorited folder automatically updates its name and path in Favorites and Recent Folders.
+- **Instant Undo & Redo:** Left-clicking Undo or Redo now acts immediately, with a compact dropdown arrow for multi-step history.
+- **Event Greetings & Telemetry:** Added reusable festive in-app event greetings and pane mode reporting, along with performance and stability improvements.
+
 ## [1.2.5] — Build 14055 (2026-12-28)
 
 - **Real-Time License & Status Sync:** Keeps app license state and server status synchronized automatically during background checks without requiring an app restart.
